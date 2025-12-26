@@ -1,0 +1,155 @@
+/* ===== Navbar Base ===== */
+
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 40px;
+  height: 80px;
+  background: linear-gradient(270deg, #b3d8d8, #d3d3da, #ffc0cb);
+  position: relative;
+}
+
+.nav-logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.nav-logo img {
+  width: 40px;
+}
+
+.nav-logo p {
+  font-size: 22px;
+  font-weight: bold;
+  color: #5a0032;
+}
+
+/* ===== Menu Desktop ===== */
+
+.nav-menu {
+  display: flex;
+  gap: 30px;
+  list-style: none;
+}
+
+.nav-menu li a {
+  text-decoration: none;
+  font-size: 20px;
+  color: #5a0032;
+  font-weight: 500;
+}
+
+/* ===== Login Cart ===== */
+
+.nav-login-cart {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.nav-login-cart button {
+  padding: 6px 16px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.nav-login-cart img {
+  width: 28px;
+}
+
+.nav-login-btn {
+  background: white;
+  border: 1px solid #ccc;
+  padding: 6px 16px;
+  border-radius: 20px;
+  cursor: pointer;
+}
+
+.nav-logout-btn {
+  background: #ff4d4d;
+  color: white;
+  border: none;
+  padding: 6px 16px;
+  border-radius: 20px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.nav-logout-btn:hover {
+  background: #e60000;
+}
+.nav-cart-count {
+  background: red;
+  color: white;
+  font-size: 12px;
+  padding: 2px 6px;
+  border-radius: 50%;
+  position: absolute;
+  top: 18px;
+  right: 32px;
+}
+
+/* ===== Hamburger ===== */
+
+.nav-dropdown {
+  display: none;
+  width: 26px;
+  cursor: pointer;
+  rotate: -90deg;
+}
+
+/* ===== Mobile Responsive ===== */
+
+@media (max-width: 991px) {
+
+  .nav-dropdown {
+    display: block;
+    rotate: -90deg;
+  }
+
+  /* Floating Dropdown Box */
+  .nav-menu {
+    position: absolute;
+    top: 75px;
+    right: 20px;
+    width: 220px;
+
+    background: white;
+    border-radius: 14px;
+    padding: 12px;
+
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+
+    opacity: 0;
+    transform: translateY(-10px);
+    pointer-events: none;
+
+    transition: all 0.25s ease;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+    z-index: 2000;
+  }
+
+  .nav-menu-visible {
+    opacity: 1;
+    transform: translateY(0);
+    pointer-events: auto;
+  }
+
+  /* Cute Menu Buttons */
+  .nav-menu li {
+    background: linear-gradient(135deg, #ffc0cb, #b3d8d8);
+    padding: 10px;
+    border-radius: 10px;
+    text-align: center;
+  }
+
+  .nav-menu li a {
+    color: #5a0032;
+    font-weight: 600;
+  }
+}

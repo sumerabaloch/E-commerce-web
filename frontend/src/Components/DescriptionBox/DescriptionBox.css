@@ -1,0 +1,72 @@
+.descriptionbox{
+  margin: 40px 80px;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* ===== NAVIGATION ===== */
+.descriptionbox-navigator{
+  display: flex;
+  flex-direction: column;
+}
+
+/* Tabs */
+.desciptionbox-nav-box{
+  display: inline-block;
+  padding: 10px 20px;
+  font-size: 14px;
+  font-weight: 600;
+  border: 1px solid #ddd;
+  border-bottom: none;
+  cursor: pointer;
+  background: #fff;
+}
+
+.desciptionbox-nav-box.fade{
+  color: #888;
+  background: #f5f5f5;
+}
+
+/* Keep both tabs inline */
+.descriptionbox-navigator > .desciptionbox-nav-box{
+  margin-right: 5px;
+}
+
+/* ===== DESCRIPTION AREA ===== */
+.descriptionbox-description{
+  border: 1px solid #ddd;
+  padding: 20px;
+  font-size: 14px;
+  color: #555;
+  line-height: 1.6;
+  border-radius: 0 6px 6px 6px;
+}
+
+/* Paragraph spacing */
+.descriptionbox-description p{
+  margin-bottom: 10px;
+}
+
+@media (max-width: 768px) {
+  .descriptionbox {
+    padding: 20px;
+    margin: 20px 0;
+  }
+
+  .desciptionbox-nav-box {
+    padding: 10px 14px;
+    font-size: 14px;
+  }
+
+  .descriptionbox-description {
+    font-size: 14px;
+  }
+}
+@media (max-width: 480px) {
+  .desciptionbox-nav-box {
+    font-size: 13px;
+  }
+
+  .descriptionbox-description {
+    font-size: 13px;
+  }
+}

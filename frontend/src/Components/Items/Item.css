@@ -1,0 +1,118 @@
+/*.item{
+  width: 350px;
+}
+
+.item p{
+  margin: 6px 0px;
+}
+
+.item-prices{
+  display: flex;
+  gap: 20px;
+}
+
+.item-price-new{
+  color: #374151;
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.item-price-old{
+  color: #8c8c8c;
+  font-size: 18px;
+  font-weight: 500;
+  text-decoration: line-through;
+}
+*/
+/* FIXED HOVER */
+/*.item{
+  transition: 0.6s;
+}
+
+.item:hover{
+  transform: scale(1.05);
+  transition: 0.6s;
+}*/
+.item {
+  width: 230px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.item img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+/* Product name */
+.item p {
+  margin: 12px 0 6px;
+  font-size: 16px;
+  font-weight: 500;
+  color: #374151;
+}
+
+/* Price row */
+.item-prices {
+  display: flex;
+  gap: 10px;
+  font-size: 15px;
+}
+
+.item-price-new {
+  color: #111827;
+  font-weight: 600;
+}
+
+.item-price-old {
+  color: #8c8c8c;
+  text-decoration: line-through;
+}
+
+/* Small devices (phones, 0–600px) */
+@media (max-width: 600px) {
+  .item {
+    width: 100%; /* Full width on small screens */
+    margin-bottom: 20px;
+  }
+
+  .item-prices {
+    flex-direction: column; /* Stack prices vertically */
+    gap: 5px;
+  }
+
+  .item p {
+    font-size: 14px;
+  }
+
+  .item-price-new,
+  .item-price-old {
+    font-size: 14px;
+  }
+}
+
+/* Medium devices (tablets, 601–900px) */
+@media (min-width: 601px) and (max-width: 900px) {
+  .item {
+    width: 40%; /* Two items per row */
+    margin-bottom: 30px;
+  }
+
+  .item p {
+    font-size: 15px;
+  }
+
+  .item-price-new,
+  .item-price-old {
+    font-size: 15px;
+  }
+}
+
+/* Large devices (desktops, 901px and up) */
+@media (min-width: 901px) {
+  .item {
+    width: 230px; /* Keep original width */
+  }
+}

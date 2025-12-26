@@ -1,0 +1,29 @@
+.admin {
+  display: flex;
+  min-height: 100vh;
+  background: #f4f6fa;
+}
+
+/* Right content area */
+.admin-main {
+  flex: 1;
+  padding: 30px;
+  background: #f9fafc;
+  overflow-y: auto;
+}
+
+/* Page heading style */
+.admin-main h2 {
+  font-size: 22px;
+  font-weight: 600;
+  color: #222;
+  margin-bottom: 20px;
+}
+
+/* Card style (optional use in pages) */
+.admin-card {
+  background: #ffffff;
+  padding: 20px;
+  border-radius: 14px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+}

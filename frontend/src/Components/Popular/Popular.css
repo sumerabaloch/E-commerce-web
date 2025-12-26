@@ -1,0 +1,90 @@
+.popular {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  /*height: 90vh;*/
+  padding: 60px 0;
+}
+
+.popular h1 {
+  color: #171717;
+  font-size: 50px;
+  font-weight: 600;
+  text-align: center;
+}
+
+.popular hr {
+  width: 160px;
+  height: 5px;
+  border: none;
+  border-radius: 10px;
+  background: #252525;
+  margin-bottom: 40px;
+  margin: 0 auto 40px auto;
+}
+
+.popular-item {
+    display: flex;
+    justify-content: center;
+  margin-top: 50px;
+ 
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+@media (max-width: 600px) {
+  .popular h1 {
+    font-size: 32px;
+  }
+
+  .popular hr {
+    width: 120px;
+    height: 4px;
+    margin-bottom: 30px;
+  }
+
+  .popular-item {
+    gap: 15px;
+    flex-direction: column; /* Stack items vertically */
+    margin-top: 30px;
+  }
+}
+
+/* Medium devices (tablets, 601–900px) */
+@media (min-width: 601px) and (max-width: 900px) {
+  .popular h1 {
+    font-size: 40px;
+  }
+
+  .popular hr {
+    width: 140px;
+    height: 4px;
+    margin-bottom: 35px;
+  }
+
+  .popular-item {
+    gap: 20px;
+    flex-wrap: wrap; /* Keep items in rows but wrap if needed */
+    margin-top: 40px;
+  }
+}
+
+/* Large devices (desktops, 901px and up) */
+@media (min-width: 901px) {
+  .popular h1 {
+    font-size: 50px;
+  }
+
+  .popular hr {
+    width: 160px;
+    height: 5px;
+    margin-bottom: 40px;
+  }
+
+  .popular-item {
+    gap: 30px;
+    flex-wrap: wrap;
+    margin-top: 50px;
+  }
+}

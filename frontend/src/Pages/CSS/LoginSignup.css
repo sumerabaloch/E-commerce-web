@@ -1,0 +1,228 @@
+/* ================= PAGE ================= */
+.loginsignup {
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #f1eef1, #e6ebf0);
+  animation: pageFade 0.8s ease;
+}
+
+/* ================= CONTAINER ================= */
+.loginsignup-container {
+  width: 100%;
+  max-width: 420px;
+  background: #ffffff;
+  padding: 40px;
+  border-radius: 20px;
+  box-shadow: 0 25px 60px rgba(0, 0, 0, 0.15);
+  animation: cardSlide 0.8s ease;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+/* ================= TITLE ================= */
+.loginsignup-container h1 {
+  text-align: center;
+  font-size: 28px;
+  margin-bottom: 30px;
+  color: #111;
+}
+
+/* ================= INPUT FIELDS ================= */
+.loginsignup-fields {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  padding: 20px;
+}
+
+.loginsignup-fields input {
+  width: 100%;
+  padding: 14px 16px;
+  border-radius: 12px;
+  border: 1px solid #ddd;
+  font-size: 15px;
+  outline: none;
+  transition: all 0.3s ease;
+  min-width: 300px; /* ensures input is never too small */
+ 
+}
+
+.loginsignup-fields input:focus {
+  border-color: #000;
+  box-shadow: 0 0 0 2px rgba(0, 0, 0, 0.08);
+}
+
+/* ================= BUTTON ================= */
+.loginsignup-container button {
+  width: 100%;
+  margin-top: 25px;
+  padding: 14px;
+  border-radius: 30px;
+  border: none;
+  background: #000;
+  color: #ffffff;
+  font-size: 16px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.35s ease;
+}
+
+.loginsignup-container button:hover {
+  background: #222;
+  transform: translateY(-2px);
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.3);
+}
+
+.loginsignup-container button:active {
+  transform: scale(0.97);
+}
+
+/* ================= LOGIN TEXT ================= */
+.loginsignup-login {
+  margin-top: 20px;
+  text-align: center;
+  font-size: 14px;
+  color: #555;
+}
+
+.loginsignup-login span {
+  color: #000;
+  font-weight: 600;
+  cursor: pointer;
+  transition: color 0.3s ease;
+}
+
+.loginsignup-login span:hover {
+  text-decoration: underline;
+}
+
+/* ================= AGREE SECTION ================= */
+.loginsignup-agree {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  margin-top: 20px;
+  font-size: 13px;
+  color: #666;
+}
+
+.loginsignup-agree input {
+  margin-top: 3px;
+}
+
+/* ================= ANIMATIONS ================= */
+@keyframes cardSlide {
+  from {
+    opacity: 0;
+    transform: translateY(40px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes pageFade {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+/* ================= RESPONSIVE MEDIA QUERIES ================= */
+
+/* Small devices (max-width: 480px) - Mobile */
+@media (max-width: 480px) {
+  .loginsignup-container {
+    max-width: 260px; 
+    padding: 35px 25px;
+    border-radius: 16px;
+  }
+
+  .loginsignup-container h1 {
+    font-size: 24px;
+  }
+
+  .loginsignup-fields input {
+    min-width: 180px;
+    font-size: 14px;
+    padding: 12px;
+    
+  }
+
+  .loginsignup-container button {
+    font-size: 15px;
+    padding: 13px;
+  }
+
+  .loginsignup-agree {
+    font-size: 12px;
+    gap: 8px;
+  }
+
+  .loginsignup-login {
+    font-size: 13px;
+  }
+}
+
+/* Medium devices (481px – 900px) - Tablets */
+@media (min-width: 481px) and (max-width: 900px) {
+  .loginsignup-container {
+    max-width: 400px; 
+    padding: 40px 30px;
+  }
+
+  .loginsignup-fields input {
+    min-width: 340px;
+    font-size: 15px;
+    padding: 14px 16px;
+  }
+
+  .loginsignup-container button {
+    font-size: 16px;
+    padding: 14px;
+  }
+
+  .loginsignup-agree {
+    font-size: 13px;
+    gap: 10px;
+  }
+
+  .loginsignup-login {
+    font-size: 14px;
+  }
+}
+
+/* Large devices (901px and up) - Desktop */
+@media (min-width: 901px) {
+  .loginsignup-container {
+    max-width: 420px;
+    padding: 40px 35px;
+  }
+
+  .loginsignup-fields input {
+    min-width: 360px;
+    font-size: 15px;
+    padding: 14px 16px;
+  }
+
+  .loginsignup-container button {
+    font-size: 16px;
+    padding: 14px;
+  }
+
+  .loginsignup-agree {
+    font-size: 13px;
+    gap: 10px;
+  }
+
+  .loginsignup-login {
+    font-size: 14px;
+  }
+}

@@ -1,0 +1,41 @@
+.navbar{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 15px 60px;
+    box-shadow: 0 1px 3px -2px #000;
+    margin-bottom: 1px;
+    background: rgb(244, 242, 242);
+   
+}
+.nav-logo{
+    height: 50px;
+    cursor: pointer;
+}
+.nav-profile {
+  height: 60px;
+  width: 60px;
+  border-radius: 50%;
+  cursor: pointer;
+  transition: transform 0.3s ease;
+}
+.nav-profile:hover {
+  transform: scale(1.1);
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 768px) {
+  .navbar {
+    padding: 0 20px;
+    height: 60px;
+  }
+
+  .nav-logo {
+    height: 38px;
+  }
+
+  .nav-profile {
+    height: 34px;
+    width: 34px;
+  }
+}

@@ -1,0 +1,37 @@
+.newcollections {
+  width: 100%;
+  padding: 80px 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+ margin: 0 auto;
+}
+
+/* Heading */
+.newcollections h1 {
+  font-size: 40px;
+  font-weight: 600;
+  color: #171717;
+  text-align: center;
+}
+
+/* Line */
+.newcollections hr {
+  width: 140px;
+  height: 5px;
+  border: none;
+  border-radius: 10px;
+  background: #252525;
+  margin: 12px auto 50px;
+}
+
+/* 🔥 MAIN FIX IS HERE */
+.collections {
+  width: 90%;
+  display: flex;
+  justify-content: center;   /* center horizontally */
+  align-items: center;
+  gap: 40px;
+  flex-wrap: wrap;           /* responsive */
+  margin-top: 40px;
+}

@@ -1,0 +1,167 @@
+.footer {
+  width: 100%;
+  background: #f9f9f9;
+  padding: 60px 0 30px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 35px;
+}
+
+/* LOGO SECTION */
+.footer-logo {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.footer-logo img {
+  width: 55px;
+}
+
+.footer-logo p {
+  font-size: 32px;
+  font-weight: 700;
+  color: #333;
+}
+
+/* LINKS */
+.footer-links {
+  display: flex;
+  gap: 30px;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.footer-links li {
+  font-size: 18px;
+  color: #555;
+  cursor: pointer;
+  transition: color 0.3s ease;
+}
+
+.footer-links li:hover {
+  color: #ff4141;
+}
+
+/* SOCIAL ICONS */
+.footer-social-icon {
+  display: flex;
+  gap: 20px;
+}
+
+.footer-icons-container {
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+  border: 1px solid #e0e0e0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.footer-icons-container img {
+  width: 22px;
+}
+
+.footer-icons-container:hover {
+  background: #ff4141;
+  transform: translateY(-3px);
+}
+
+.footer-icons-container:hover img {
+  filter: brightness(0) invert(1);
+}
+
+/* COPYRIGHT */
+.footer-copyright {
+  width: 100%;
+  text-align: center;
+}
+
+.footer-copyright hr {
+  width: 80%;
+  border: none;
+  border-top: 1px solid #ddd;
+  margin-bottom: 15px;
+}
+
+.footer-copyright p {
+  font-size: 14px;
+  color: #777;
+}
+/* Small devices (phones, 0–600px) */
+@media (max-width: 600px) {
+  .footer-logo p {
+    font-size: 24px;
+  }
+
+  .footer-links li {
+    font-size: 16px;
+    margin-bottom: 8px;
+  }
+
+  .footer-icons-container {
+    width: 40px;
+    height: 40px;
+  }
+
+  .footer-icons-container img {
+    width: 20px;
+  }
+
+  .footer-copyright hr {
+    width: 90%;
+  }
+}
+
+/* Medium devices (tablets, 601–900px) */
+@media (min-width: 601px) and (max-width: 900px) {
+  .footer-logo p {
+    font-size: 28px;
+  }
+
+  .footer-links li {
+    font-size: 17px;
+  }
+
+  .footer-icons-container {
+    width: 42px;
+    height: 42px;
+  }
+
+  .footer-icons-container img {
+    width: 21px;
+  }
+
+  .footer-copyright hr {
+    width: 85%;
+  }
+}
+
+/* Large devices (desktops, 901px and up) */
+@media (min-width: 901px) {
+  .footer-logo p {
+    font-size: 32px;
+  }
+
+  .footer-links li {
+    font-size: 18px;
+  }
+
+  .footer-icons-container {
+    width: 45px;
+    height: 45px;
+  }
+
+  .footer-icons-container img {
+    width: 22px;
+  }
+
+  .footer-copyright hr {
+    width: 80%;
+  }
+}
